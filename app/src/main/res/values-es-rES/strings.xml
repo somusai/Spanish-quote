@@ -1,0 +1,550 @@
+<resources>
+    <string name="app_name">Motivo español</string>
+
+
+    <string name="motiv1">“Haciendo y deshaciendo se va aprendiendo."</string>
+    <string name="motiv2">“El arte de vencer se aprende en las derrotas.”</string>
+    <string name="motiv3">“Tener un piano no te hace pianista.”</string>
+    <string name="motiv4">“Deja de buscar la felicidad en el mismo lugar en el que la perdiste.”</string>
+    <string name="motiv5">“El orgullo no engorda, trágatelo de vez en cuando.”</string>
+    <string name="motiv6">“Tu único límite es tu mente.”</string>
+    <string name="motiv7">“Ya que estamos de paso, dejemos huellas bonitas.”</string>
+    <string name="motiv8">“Cree en ti mismo y serás imparable.”</string>
+    <string name="motiv9">“Podrán robarte las ideas pero nunca el talento.”</string>
+    <string name="motiv10">“La vida es corta. Vive apasionadamente y siente la felicidad.”</string>
+    <string name="motiv11">"La inteligencia sin ambición es un pájaro sin alas." - Salvadore Dali</string>
+    <string name="motiv12">"Nunca debes ponerte nervioso por nada. Lo que hoy parece importante mañana ya no lo es." </string>
+    <string name="motiv13">“Todo es hoy. Todo está presente. Todo está, todo es aquí. Pero también todo está en otra parte y en otro tiempo. Fuera de sí y pleno de sí…” </string>
+    <string name="motiv14">“Podrán cortar todas las flores pero no podrán detener la primavera.” </string>
+    <string name="motiv15">“Hay momentos para recitar poesías y hay momentos para boxear.” </string>
+    <string name="motiv16">“No llores porque se terminó, sonríe porque sucedió.” – Gabriel García Márquez</string>
+    <string name="motiv17">“La vida es simple, pero insistimos en hacerla complicada.” – Confusio</string>
+    <string name="motiv18">“El secreto de la vida no es hacer siempre lo que se quiere, sino querer siempre lo que se hace.” – León Tolstoi</string>
+    <string name="motiv19">“No cuentes los días, haz que los días cuenten.” – Muhammad Ali</string>
+    <string name="motiv20">“Sonreír y no darse mala vida por nadie, esa es la actitud.” </string>
+    <string name="motiv21">“A veces sentimos que lo que hacemos es tan solo una gota en el mar, pero el mar sería menos si le faltara una gota.” – Mother Teresa</string>
+    <string name="motiv22">“La educación es una tarea para toda la vida; sólo se termina al morir.”</string>
+    <string name="motiv123">“Hasta los árboles más altos comienzan siempre como una semilla.”</string>
+    <string name="motiv24">“Los esfuerzos fallidos están ahí para examinarlos y aprender de ellos.”</string>
+    <string name="motiv25">“Es una cosa terrible desperdiciar el tiempo libre. Lee un libro.”</string>
+    <string name="motiv26">“Si no estás dispuesto a aprender, nadie podrá ayudarte.”</string>
+    <string name="motiv27">“Aprendiendo enseñarás, y enseñando aprenderás.”</string>
+    <string name="motiv128">“Se necesita mucho tiempo para aprender a hacer algo de manera sencilla.”</string>
+    <string name="motiv29">“He aprendido que aún tengo mucho que aprender.”</string>
+    <string name="motiv130">“El conocimiento es saber algo; la inteligencia es saber usar ese conocimiento.”</string>
+    <string name="motiv31">“Liderazgo y aprendizaje son indispensables entre sí.”</string>
+    <string name="motiv32">“Aprende de la historia o estarás condenado a repetirla.”</string>
+    <string name="motiv33">“Aprender otro idioma es como convertirse en otra persona.”</string>
+    <string name="motiv34">“Aprender otro idioma no es sólo aprender nuevas palabras, sino aprender otra forma de pensar sobre las cosas.”</string>
+    <string name="motiv35">“Vive como si fueras a morir mañana. Aprende como si fueras a vivir por siempre.”</string>
+    <string name="motiv36">“El aprendizaje es un tesoro que seguirá a su dueño a todas partes.”</string>
+    <string name="motiv37">“El aprendizaje es experiencia. Todo lo demás sólo es información.”</string>
+    <string name="motiv38">“Nunca ignores una oportunidad para mejorar.”</string>
+    <string name="motiv39">“Nunca dejes de aprender, porque la vida nunca deja de enseñar.”</string>
+    <string name="motiv40">“Cuando se deja de aprender, se comienza a morir.”</string>
+    <string name="motiv41">“Un idioma te pone en el corredor de la vida. Dos idiomas te abren cada puerta del camino.”</string>
+    <string name="motiv42">“Creo firmemente que la autoeducación es la única forma de educación que hay.”</string>
+    <string name="motiv43">“Habla un nuevo idioma para que el mundo sea un nuevo mundo.”</string>
+    <string name="motiv44">“Los maestros abren la puerta, pero debes entrar por ti mismo.”</string>
+    <string name="motiv45">“Dime y lo olvido, enséñame y lo recuerdo, involúcrame y aprendo.”</string>
+    <string name="motiv46">“Lo bello de aprender es que nadie te lo puede quitar.”</string>
+    <string name="motiv47">“La mejor forma de aprender es hacer; la peor forma de enseñar es hablar.”</string>
+    <string name="motiv48">“La cosa más grande en la vida es mantener la mente joven.”</string>
+    <string name="motiv49">“Si estás decidido a aprender, nadie podrá detenerte.”</string>
+    <string name="motiv50">“Los límites de mi lenguaje son los límites de mi mundo.”</string>
+    <string name="quotes">Citas</string>
+    <string name="menupage">Haga clic para ir a la página del menú. </string>
+    <string name="swipepg">"Cotizaciones deslizando hacia la izquierda y hacia la derecha "</string>
+    <string name="inspirat1">“La mente lo es todo. Te conviertes en aquello en lo que piensas."</string>
+    <string name="iinspirat2">“La única meta que no puedes alcanzar es aquella que no persigues."</string>
+    <string name="inspirat3">“Camina con seguridad hacia tus sueños. Vive la vida que has imaginado.”</string>
+    <string name="inspirat4">“La única persona que estás destinada a ser es la persona que tú decidas ser.”</string>
+    <string name="inspirat5">“El mundo es un libro; aquellos que no viajan sólo leen una página.”</string>
+    <string name="inspirat6">“Aquellos que hablan muchos idiomas viven tantas vidas como las lenguas que hablan.”</string>
+    <string name="inspirat7">“Aprendemos del fracaso, no del éxito."</string>
+    <string name="inspirat8">“Aprendemos a hacer las cosas haciéndolas."</string>
+    <string name="inspirat9">“Aprendemos a hacer algo haciéndolo. No hay otra manera.”</string>
+    <string name="inspirat10">“Lo que la mente puede concebir y creer, lo puede lograr.”</string>
+    <string name="inspirat11">“Lo que aprendes es tu mayor tesoro.”</string>
+    <string name="inspirat12">“Cuando hagas lo que más temes, podrás hacer cualquier cosa.”</string>
+    <string name="inspirat13">“Si piensas que puedes, o si piensas que no puedes, en cualquier caso tienes razón.”</string>
+    <string name="inspirat14">“Tu tiempo es limitado, no lo pierdas viviendo la vida de otro.”</string>
+    <string name="inspirat15">“Un hombre no es más que el producto de sus pensamientos. Se convierte en aquello en lo que piensa.”</string>
+    <string name="inspirat16">“Cada idioma que aprendes te abre nuevas oportunidades.”</string>
+    <string name="inspirat17">La educación es el arma más poderosa que puedes usar para cambiar el mundo.”</string>
+    <string name="inspirat18">“Yo no soy producto de mis circunstancias. Yo soy producto de mis decisiones.”</string>
+    <string name="inspirat19">“Comparte tu conocimiento. Es una forma de lograr la inmortalidad.”</string>
+    <string name="inspirat20">“La lengua no tiene hueso, pero corta lo más grueso"</string>
+    <string name="inspirat21">“La acción es la clave fundamental para todo éxito."</string>
+    <string name="inspirat22">“Nunca renuncies a un sueño por el tiempo que se requiere para lograrlo. El tiempo pasará de todas formas."</string>
+    <string name="inspirat23">“No puedo cambiar la dirección del viento, pero sí ajustar mis velas para llegar a mi destino."</string>
+    <string name="inspirat24">“La mayoría de las personas gastan más tiempo y energías en hablar de los problemas que en afrontarlos"</string>
+    <string name="inspirat25">“Todos nuestros sueños se pueden hacer realidad si tenemos el coraje de perseguirlos."</string>
+    <string name="inspirat26">“Cambia tus pensamientos y cambiarás tu mundo.” – Norman Vincent Peale</string>
+    <string name="inspirat27">“Trabaja duro en silencio, que el éxito sea tu ruido.” – Frank Ocean</string>
+    <string name="inspirat28">“No importa lo lento que vayas, siempre y cuando no te detengas.” – Confucio</string>
+    <string name="inspirat29">“Recuerda que la felicidad es una forma de viajar, no un destino.” – Roy L. Goodman </string>
+    <string name="inspirat30">“Los desafíos son los que hacen que la vida sea interesante y superarlos es lo que hace la vida significativa.” – Joshua J. Marine</string>
+    <string name="inspirat31">“Yo prefiero ser un fracaso en algo que me gusta, que un éxito en algo que odio.” – George Burns</string>
+    <string name="inspirat32">“La vida es un 10% lo que me ocurre y 90% cómo reacciono a ello.” – Charles R. Swindoll</string>
+    <string name="inspirat33">“La persona que dice que algo no puede hacerse no debe interrumpir a la persona que lo está haciendo.” – Proverbio chino</string>
+    <string name="inspirat34">“Los ganadores nunca se rinden y los que se rinden nunca ganan.” – Atribuida a Vince Lombardi</string>
+    <string name="inspirat35">“No conquistamos a la montaña, sino a nosotros mismos.” – Edmund Hillary</string>
+    <string name="inspirat36">“Quieres saber quién eres? No preguntes. ¡Actúa! La acción delineará y definirá quién eres.” – Thomas Jefferson</string>
+    <string name="inspirat37">“Si puedes soñarlo, puedes lograrlo.” – Zig Ziglar</string>
+    <string name="inspirat38">“El conocimiento tiene que ser mejorado, desafiado e incrementado constantemente, o se desvanece.” – Peter Drucker</string>
+    <string name="inspirat39">“No cuentes los días, haz que los días cuenten.” – Muhammad Ali</string>
+    <string name="inspirat40">“La felicidad no es algo que pospones para el futuro; es algo que diseñas para el presente.</string>
+    <string name="inspirat41">“Recuerda que no conseguir lo que quieres es a veces un maravilloso golpe de suerte.” – Dalai Lama.</string>
+    <string name="inspirat42">“La falta de miedo es como un músculo. Sé por propia experiencia que cuanto más lo ejercitas más natural se convierte el no dejar que los miedos guíen tu vida.</string>
+    <string name="inspirat43">“El secreto real del éxito es el entusiasmo.” – Walter Chrysler.</string>
+    <string name="inspirat44">“Para evitar la crítica no hagas nada, no digas nada, no seas nada.” – Elbert Hubbard</string>
+    <string name="inspirat45">“El éxito no es la llave de la felicidad. La felicidad es la llave del éxito. Si amas lo que haces, tendrás éxito.” – Albert Schweitzer</string>
+    <string name="inspirat46">“Sé agradecido por lo que tienes; terminarás teniendo más. Si te concentras en lo que no tienes, nunca, jamás tendrás suficiente.” – Oprah Winfrey</string>
+    <string name="inspirat47">“Las limitaciones solo habitan en nuestra mente. Pero si usamos nuestra imaginación, nuestras posibilidades son ilimitadas"</string>
+    <string name="inspirat48">“El talento es más barato que la sal de mesa. Lo que separa el individuo talentoso del exitoso es un montón de trabajo duro.” – Stephen King</string>
+    <string name="inspirat49">“No soy producto de mis circunstancias. Soy producto de mis decisiones.” – Stephen Covey</string>
+    <string name="inspirat50">“No puedes controlar todos los eventos que te suceden, pero puedes decidir no ser reducido por ellos.” – Maya Angelou</string>
+    <string name="postiv1">“Muchos de nosotros no estamos viviendo nuestros sueños porque estamos viviendo nuestros miedos.” – Les Brown</string>
+    <string name="postiv2">“La forma más común en que las personas renuncian a su poder es pensar que no tienen ninguno.” – Alice Walker.</string>
+    <string name="postiv3">“Los tiempos difíciles no perduran, pero las personas fuertes sí.” – Robert H. Schuller.</string>
+    <string name="postiv4">“La mente es todo. Te conviertes en lo que piensas.” – Buda.</string>
+    <string name="postiv5">“Es en los momentos de mayor oscuridad cuando debemos enfocarnos para ver la luz.” – Aristóteles Onassis.</string>
+    <string name="postiv6">“Sueña en grande y atrévete a fallar.” – Norman Vaughan</string>
+    <string name="postiv7">“No importa lo que te diga la gente, las palabras y las ideas pueden cambiar el mundo.” – Robin Williams.</string>
+    <string name="postiv8">“Recuerda, nadie puede hacer que te sientas inferior sin tu consentimiento.” – Eleanor Roosevelt.</string>
+    <string name="postiv9">“No podemos ayudar a todos, pero todo el mundo puede ayudar a alguien.” – Ronald Reagan.</string>
+    <string name="postiv10">“Nuestras vidas empiezan a terminar el día en que guardamos silencio acerca de las cosas que importan.” – Martin Luther King, Jr.</string>
+    <string name="postiv11">“Iré a cualquier parte siempre y cuando sea hacia delante.” – David Livingston.</string>
+    <string name="postiv12">“El pesimista ve dificultad en toda oportunidad. El optimista ve oportunidad en toda dificultad.” – Winston Churchill.</string>
+    <string name="postiv13">“Estamos aquí para aportar lo que podamos a la vida, no para obtener lo que podamos de ella”. —William Osler</string>
+    <string name="postiv14">“Esté donde esté; de lo contrario, perderá su vida.” — Buda</string>
+
+
+    <string name="postiv15">“El propósito de la vida es una vida con propósito.” —Robert Byrne</string>
+    <string name="postiv16">“Solo pasamos por este mundo una vez.” —Stephen Jay Gould</string>
+    <string name="postiv17">“La vida no se trata de hitos, sino de momentos.” —Rose Kennedy</string>
+    <string name="postiv18">“Uno de los secretos más profundos de la vida es que todo lo que realmente vale la pena hacer es lo que hacemos por los demás.” —Lewis Carroll</string>
+    <string name="postiv19">“La vida es dura, cariño, pero tú también.” —Stephanie Bennett Henry</string>
+    <string name="postiv20">“Hay suficiente amor en este mundo para todos, si la gente simplemente lo mira.” —Kurt Vonnegut</string>
+    <string name="postiv21">“A la larga, el arma más afilada de todas es un espíritu bondadoso y gentil.” —Ana Frank</string>
+    <string name="postiv22">“Vivir una experiencia, un destino particular, es aceptarlo plenamente.” —Albert Camus</string>
+
+
+
+    <string name="postiv23">“La vida no se trata de esperar a que pase la tormenta, se trata de aprender a bailar bajo la lluvia.” —Vivian Greene</string>
+    <string name="postiv24">“El misterio de la vida no es un problema por resolver, sino una realidad por experimentar.” —Frank Herbert</string>
+    <string name="postiv25">“El éxito no es definitivo; el fracaso no es fatal: lo que cuenta es la valentía para continuar.” —Winston Churchill</string>
+    <string name="postiv26">“Es mejor fracasar en la originalidad que triunfar en la imitación.” —Herman Melville</string>
+    <string name="postiv27">“El camino al éxito y al fracaso son casi exactamente el mismo.” —Colin R. Davis</string>
+    <string name="postiv28">“El éxito suele llegar a quienes están demasiado ocupados para buscarlo.” —Henry David Thoreau</string>
+    <string name="postiv29">“Desarrolla el éxito a partir de los fracasos. El desánimo y el fracaso son dos de los peldaños más seguros hacia el éxito.” —Dale Carnegie</string>
+
+
+    <string name="postiv30">“Hay tres maneras de alcanzar el éxito definitivo: La primera es ser amable. La segunda es ser amable. La tercera es ser amable.” —Mister Rogers</string>
+    <string name="postiv31">“Nunca soñé con el éxito. Trabajé para conseguirlo.” —Estée Lauder</string>
+    <string name="postiv32">“El éxito es ir de fracaso en fracaso sin perder el entusiasmo.” —Winston Churchill</string>
+    <string name="postiv33">“La perfección no es alcanzable. Pero si la perseguimos, podemos alcanzar la excelencia.” —Vince Lombardi</string>
+    <string name="postiv34">“Ten una buena idea y no la abandones. Persevera y trabaja en ella hasta que esté bien hecha.” —Walt Disney</string>
+    <string name="postiv35">“El optimismo es la fe que conduce al logro. Nada se puede hacer sin esperanza y confianza.” —Helen Keller</string>
+    <string name="postiv36"> “El pesimista ve dificultades en cada oportunidad. El optimista ve oportunidades en cada dificultad.” —Winston Churchill</string>
+    <string name="postiv37">“La experiencia es una maestra inflexible porque primero da la prueba y después la lección.” ―Vernon Sanders Law</string>
+    <string name="postiv38">“Fijarse metas es el secreto de un futuro prometedor.” —Tony Robbins</string>
+
+    <string name="postiv39"> “Concentra todos tus pensamientos en el trabajo que tienes entre manos. Los rayos del sol no queman hasta que se enfocan.” —Alexander Graham Bell</string>
+    <string name="postiv40">“Fijarse metas es el primer paso para convertir lo invisible en visible.” —Tony Robbins</string>
+    <string name="postiv41">“Es mejor fracasar en la originalidad que tener éxito en la imitación.” —Herman Melville</string>
+    <string name="postiv42">“El camino al éxito y al fracaso son casi exactamente el mismo.” —Colin R. Davis</string>
+    <string name="postiv43">“El éxito suele llegar a quienes están demasiado ocupados para buscarlo.” —Henry David Thoreau</string>
+    <string name="postiv44">“Desarrolla el éxito a partir de los fracasos. El desánimo y el fracaso son dos de los peldaños más seguros hacia el éxito.” —Dale Carnegie</string>
+    <string name="postiv45">“La experiencia es una maestra inflexible porque primero da el examen y después la lección.” ―Vernon Sanders Law</string>
+    <string name="postiv46">“Tener una actitud positiva no es ser indeciso, es una forma concreta e inteligente de ver los problemas, los desafíos y los obstáculos.” ​​—Jeff Moore</string>
+    <string name="postiv47">“Si miras hacia el lado correcto, puedes ver que el mundo entero es un jardín.” —Frances Hodgson Burnett</string>
+
+
+
+
+    <string name="postiv48">“Mantener una actitud positiva marca una gran diferencia en tu vida.” —Ellen DeGeneres</string>
+    <string name="postiv49">“Desarrollar una actitud positiva comienza con la confianza en uno mismo.” —Roger Fritz</string>
+    <string name="postiv50">“Todos podemos trabajar en una actitud positiva y aprender a usarla.” —Capitán Jack Sparrow</string>
+    <string name="lifeq1">“Nuestra vida es lo que nuestros pensamientos hacen de ella.” — Marco Aurelio</string>
+    <string name="lifeq2">“Vive la vida al máximo y céntrate en lo positivo.” — Matt Cameron</string>
+    <string name="lifeq3">“Una actitud positiva puede que no resuelva todos nuestros problemas, pero es la única opción que tenemos si queremos salir de ellos.” ​​— Subodh Gupta</string>
+    <string name="lifeq4">“Si algo no te gusta, cámbialo. Si no puedes cambiarlo, cambia tu actitud.” — Maya Angelou</string>
+    <string name="lifeq5">“El optimismo es la fe que conduce al logro; nada se puede lograr sin esperanza.” — Helen Keller</string>
+
+
+    <string name="lifeq6">“La única discapacidad en la vida es una mala actitud.” – Scott Hamilton</string>
+    <string name="lifeq7">“Tu actitud puede impulsarte hacia adelante o puede hundirte. ¡La decisión siempre es tuya!” – Catherine Pulsifer</string>
+    <string name="lifeq8">“La actitud es un pequeño detalle que marca una gran diferencia.” – Winston S. Churchill</string>
+    <string name="lifeq9">“Si miras hacia el lado correcto, puedes ver que el mundo entero es un jardín.” – Frances Hodgson Burnett</string>
+    <string name="lifeq10">“Todos estamos en la miseria, pero algunos miramos las estrellas.” – Oscar Wilde</string>
+    <string name="lifeq11">“Una actitud positiva es el pasaporte de una persona a un futuro mejor.” – Jeff Keller</string>
+    <string name="lifeq12">“No permitas que los pensamientos negativos entren en tu mente, porque son malas hierbas que sofocan la confianza.” – Bruce Lee</string>
+    <string name="lifeq13">“Mantén tu rostro siempre hacia la luz del sol, y las sombras caerán tras de ti.” — Walt Whitman</string>
+    <string name="lifeq14">“Mantener una actitud positiva marca una gran diferencia en tu vida.” — Ellen DeGeneres</string>
+
+
+    <string name="lifeq15">“Siempre me gusta ver la vida desde una perspectiva optimista, pero soy lo suficientemente realista como para saber que es un asunto complejo.” — Walt Disney</string>
+    <string name="lifeq16">“Para ser un gran campeón, debes creer que eres el mejor. Si no lo eres, finge que lo eres.” — Muhammad Ali</string>
+    <string name="lifeq17">“A menudo puedes cambiar tus circunstancias cambiando tu actitud.” — Eleanor Roosevelt</string>
+    <string name="lifeq18">“Nuestra actitud hacia la vida determina la actitud de la vida hacia nosotros.” — John Mitchell</string>
+    <string name="lifeq19">“Una actitud débil se convierte en una actitud débil.” — Albert Einstein</string>
+    <string name="lifeq20">“Convéncete cada día de que mereces una buena vida. Libérate del estrés, respira. Mantén una actitud positiva, todo está bien.” – Alemania Kent</string>
+    <string name="lifeq21">“Para triunfar, hay que creer demasiado.” – Dabo Swinney</string>
+    <string name="lifeq22">“Tu problema no es el problema, sino tu actitud ante el problema.” – Ann Brashares</string>
+
+
+    <string name="lifeq23">“Las cosas salen mejor para quienes aprovechan al máximo el resultado.” – John Wooden</string>
+    <string name="lifeq24">"Cuando te entusiasma lo que haces, sientes esa energía positiva. Es muy simple.” – Paulo Coelho</string>
+    <string name="lifeq25">“Necesitas una actitud para sobrevivir. No solo te sirves a ti mismo. Ayudas a otros a crecer y creces con ellos.” – Oprah Winfrey</string>
+    <string name="lifeq26">“La excelencia no es una habilidad. Es una actitud.” – Ralph Marston</string>
+    <string name="lifeq27">“Tanto si crees que puedes como si crees que no puedes, tienes razón.” – Henry Ford</string>
+    <string name="lifeq28">“Dos cosas te definen: tu paciencia cuando no tienes nada y tu actitud cuando lo tienes todo.” – George Bernard Shaw</string>
+    <string name="lifeq29">“La actitud es muy importante. Porque tu comportamiento refleja cómo te sientes.” – Lou Ferrigno</string>
+    <string name="lfifeq30">“Actuar es mágico. Cambia tu apariencia y tu actitud, y podrás ser quien quieras.” – Alicia Witt</string>
+    <string name="lifeq31">“Tu actitud, no tu aptitud, determinará tu altitud.” – Zig Ziglar</string>
+
+
+    <string name="lifeq32">“Ser fundador no es un trabajo, es un rol, una actitud.” – Jack Dorsey</string>
+    <string name="lifeq33">“La vida es tu sube y baja. Puede que no mantengas el equilibrio por mucho tiempo, pero puedes aspirar a un máximo después de cada mínimo.” – Sanita Belgrave</string>
+    <string name="lifeq34">“No pierdas el tiempo con explicaciones: la gente solo oye lo que quiere oír.” – Paulo Coelho</string>
+    <string name="lifeq35">“Considera cada salida como una entrada a otro lugar.” – Tom Stoppard</string>
+    <string name="lifeq36">“Vive rápido. Muere joven. Sé audaz. Diviértete.” – Lana Del Rey</string>
+    <string name="lifeq37">“Construir una actitud positiva comienza con la confianza en uno mismo.” – Roger Fritz</string>
+    <string name="lifeq38">“La mejor manera de predecir el futuro es crearlo.” - Abraham Lincoln</string>
+    <string name="lifeq39">"No esperes las oportunidades, créalas." - Charles R. Schwab</string>
+
+
+    <string name="lifeq40">"El mayor riesgo es no correr ningún riesgo. En un mundo que cambia rápidamente, la única estrategia que garantiza el fracaso es no correr riesgos." - Mark Zuckerberg</string>
+    <string name="lifeq41">"La mayor aventura que puedes emprender es vivir la vida de tus sueños." - Oprah Winfrey</string>
+    <string name="lifeq42">"Tus clientes más insatisfechos son tu mayor fuente de aprendizaje." - Bill Gates</string>
+    <string name="lifeq43">"El éxito no es la clave de la felicidad. La felicidad es la clave del éxito. Si amas lo que haces, tendrás éxito." - Albert Schweitzer</string>
+    <string name="lifeq44">"El único límite para nuestra realización del mañana serán nuestras dudas de hoy." - Franklin D. Roosevelt</string>
+    <string name="lifeq45">"Fallas el 100% de las veces que no disparas." - Wayne Gretzky</string>
+    <string name="lifeq46">"La mejor manera de encontrarse a uno mismo es perderse en el servicio a los demás." - Mahatma Gandhi</string>
+    <string name="lifeq47">"El mejor momento para plantar un árbol fue hace 20 años. El segundo mejor momento es ahora." - Proverbio chino</string>
+    <string name="lifeq48">"No puedes construir una reputación basándose en lo que vas a hacer." - Henry Ford</string>
+    <string name="lifeq49">"La manera de empezar es dejar de hablar y empezar a hacer." - Walt Disney</string>
+
+
+
+
+    <string name="lifeq50">"Las personas exitosas hacen lo que las personas fracasadas no están dispuestas a hacer. No desees que fuera más fácil, desea ser mejor." – Jim Rohn</string>
+    <string name="attit1">Si miras hacia el lado correcto, puedes ver que el mundo entero es un jardín." —Frances Hodgson Burnett</string>
+    <string name="atti2">"Tener una actitud positiva no es ser indeciso, es una forma concreta e inteligente de ver los problemas, los desafíos y los obstáculos." —Jeff Moore</string>
+    <string name="atti3">"Mantener una actitud positiva marca una gran diferencia en tu vida." —Ellen DeGeneres</string>
+    <string name="atti4">"Desarrollar una actitud positiva comienza con la confianza en uno mismo." —Roger Fritz</string>
+    <string name="atti5">"Una actitud positiva es algo en lo que todos pueden trabajar y todos pueden aprender a emplearla." —Capitán Jack Sparrow</string>
+    <string name="atti6">“Una actitud positiva puede que no resuelva todos nuestros problemas, pero es la única opción que tenemos si queremos salir de ellos.” ​​—Subodh Gupta</string>
+    <string name="atti7">“El pensamiento positivo te permitirá hacer todo mejor que el pensamiento negativo.” —Zig Ziglar</string>
+    <string name="atti8">“Lo más importante que usarás en tu vida es tu actitud.” —Jeff Moore</string>
+
+
+
+    <string name="atti9">“El optimismo es la fe que conduce al logro; nada se puede hacer sin esperanza.” —Helen Keller</string>
+    <string name="atti10">“A menudo puedes cambiar tus circunstancias cambiando tu actitud.” —Eleanor Roosevelt</string>
+    <string name="atti11">“Sé positivo. Tu mente es más poderosa de lo que crees. Lo que está abajo en el pozo, sube en el cubo. Llénate de cosas positivas.” –Tony Dungy</string>
+    <string name="atti12">“Ten siempre presente que tu propia determinación de triunfar es más importante que cualquier otra cosa.” —Abraham Lincoln</string>
+    <string name="atti13">“El optimismo es un imán de felicidad. Si te mantienes positivo, atraerás cosas buenas y buenas personas.” —Mary Lou Retton</string>
+    <string name="atti14">“Para ser un gran campeón debes creer que eres el mejor. Si no lo eres, finge que lo eres.” —Muhammad Ali</string>
+    <string name="atti15">“Siempre pasas por alto el fracaso en el camino al éxito.” —Mickey Rooney</string>
+
+
+    <string name="atti16">“Siempre me gusta ver la vida desde una perspectiva optimista, pero soy lo suficientemente realista como para saber que es compleja.” —Walt Disney</string>
+    <string name="atti17">“Mantén una actitud positiva, incluso si los resultados no parecen llegar tan rápido como deseas.” —James Thompson</string>
+    <string name="atti18">“En mi opinión, si quieres el arcoíris, tienes que aguantar la lluvia.” —Dolly Parton</string>
+    <string name="atti19">“Necesitas una actitud de supervivencia. No solo te sirves a ti mismo. Ayudas a otros a crecer y creces con ellos.” ​​—Oprah Winfrey</string>
+    <string name="atti20">“Cambiar tu mentalidad es revolucionario.” —Frank Sonnenberg</string>
+    <string name="atti21">“Dos cosas te definen: tu paciencia cuando no tienes nada y tu actitud cuando lo tienes todo.” –George Bernard Shaw</string>
+    <string name="atti22">“Todos tus sueños pueden hacerse realidad si tienes el coraje de perseguirlos.” ​​—Walt Disney</string>
+    <string name="atti23">“Son las buenas personas las que crean buenos lugares.” – Anna Sewell, Black Beauty</string>
+    <string name="atti24">“Vive la vida al máximo y céntrate en lo positivo.” — Matt Cameron</string>
+
+
+    <string name="atti25">“Todos estamos en la miseria, pero algunos solo miramos las estrellas.” – Oscar Wilde</string>
+    <string name="atti26">“La actitud es algo pequeño que marca una gran diferencia.” – Winston S. Churchill</string>
+    <string name="atti27">“Una actitud positiva es el pasaporte de una persona a un futuro mejor.” – Jeff Keller</string>
+    <string name="atti28">“Mantener una actitud positiva marca una gran diferencia en tu vida.” — Ellen DeGeneres</string>
+    <string name="atti29">“Siempre me gusta ver el lado optimista de la vida, pero soy lo suficientemente realista como para saber que la vida es compleja.” — Walt Disney</string>
+    <string name="atti30">“Para ser un gran campeón, debes creer que eres el mejor. Si no lo eres, finge que lo eres.” — Muhammad Ali</string>
+    <string name="atti31">“A menudo puedes cambiar tus circunstancias cambiando tu actitud.” – Eleanor Roosevelt</string>
+    <string name="atti32">“Nuestra actitud hacia la vida determina la actitud de la vida hacia nosotros.” — John Mitchell</string>
+    <string name="atti33">“La debilidad de actitud se convierte en debilidad de carácter.” — Albert Einstein</string>
+
+
+    <string name="atti34">“Convéncete cada día de que mereces una buena vida. Libérate del estrés, respira. Mantén una actitud positiva, todo está bien.” – Germany Kent</string>
+    <string name="atti35">“Perdimos porque nos dijimos que perdimos.” – León Tolstói</string>
+    <string name="atti36">“Las cosas salen mejor para quienes aprovechan al máximo las circunstancias.” – John Wooden</string>
+    <string name="atti37">“Necesitas una actitud para sobrevivir. No solo te sirves a ti mismo. Ayudas a otros a crecer y creces con ellos.” ​​— Oprah Winfrey</string>
+    <string name="atti38">“La excelencia no es una habilidad. Es una actitud.” – Ralph Marston</string>
+    <string name="atti39">“Tanto si crees que puedes como si crees que no puedes, tienes razón.” – Henry Ford</string>
+    <string name="atti40">“Dos cosas te definen: tu paciencia cuando no tienes nada y tu actitud cuando lo tienes todo.” – George Bernard Shaw</string>
+    <string name="atti41">“Actuar es mágico. Cambia tu apariencia y tu actitud, y podrás ser quien quieras.” – Alicia Witt</string>
+    <string name="atti42">“Ser fundador no es un trabajo, es un rol, una actitud.” – Jack Dorsey</string>
+
+
+    <string name="atti43">“La vida es tu sube y baja. Puede que no mantengas el equilibrio por mucho tiempo, pero puedes aspirar a un máximo después de cada mínimo.” – Sanita Belgrave</string>
+    <string name="atti44">“No pierdas el tiempo con explicaciones: la gente solo oye lo que quiere oír.” – Paulo Coelho</string>
+    <string name="atti45">“Vive rápido. Muere joven. Sé salvaje. Diviértete.” – Lana Del Rey</string>
+    <string name="atti46">“Construir una actitud positiva comienza con la confianza en uno mismo.” – Roger Fritz</string>
+    <string name="atti47">“La mejor manera de predecir el futuro es crearlo.” – Abraham Lincoln</string>
+    <string name="atti48">“No esperes las oportunidades, créalas.” – Charles R. Schwab</string>
+    <string name="atti49">“La mayor aventura que puedes emprender es vivir la vida de tus sueños.” - Oprah Winfrey</string>
+    <string name="atti50">"Lo más difícil es la decisión de actuar; el resto es solo tenacidad." – Amelia Earhart</string>
+    <string name="busin1">"El éxito no es definitivo; el fracaso no es fatal: lo que cuenta es la valentía para continuar." Winston Churchill</string>
+    <string name="busi2">"La manera de empezar es dejar de hablar y empezar a hacer." – Walt Disney</string>
+
+
+    <string name="busi3">"Las grandes cosas en los negocios nunca las hace una sola persona. Las hace un equipo." – Steve Jobs</string>
+    <string name="busi4">Una pequeña empresa es una forma increíble de servir y dejar un impacto en el mundo en el que vives." – Nicole Snow</string>
+    <string name="busi5">"No tengas miedo de renunciar a lo bueno para ir por lo grandioso." – John D. Rockefeller</string>
+    <string name="busi6">"No se trata de ideas. Se trata de hacer realidad las ideas." – Scott Belsky</string>
+    <string name="busi7">"Tus clientes más insatisfechos son tu mayor fuente de aprendizaje." – Bill Gates</string>
+    <string name="busi8">"Las pequeñas empresas pueden ser ágiles y responder a las necesidades de los clientes de una manera que las grandes empresas no pueden."</string>
+    <string name="busi9">"Toda gran empresa comenzó con una idea simple y la valentía de dar el primer paso."</string>
+    <string name="busi10">"El éxito no es la clave de la felicidad. La felicidad es la clave del éxito. Si amas lo que haces, tendrás éxito." – Albert Schweitzer</string>
+    <string name="busi11">"Sueña en grande, empieza poco a poco, pero sobre todo, comienza." – Simon Sinek</string>
+
+
+    <string name="busi12">"Cada desafío que enfrenta tu negocio es solo una oportunidad disfrazada; el éxito depende de la creatividad con la que la descubras."</string>
+    <string name="busi13">"No te dejes intimidar por lo que no sabes. Esa puede ser tu mayor fortaleza y asegurarte de hacer las cosas de forma diferente a los demás."</string>
+    <string name="busi14">"No hay fuerza más poderosa que una mujer decidida a ascender." – Bosa Sebele</string>
+    <string name="busi15">"Construir un negocio no se trata de ser el mejor en algo; se trata de ser el mejor aprendiendo y adaptándose."</string>
+    <string name="busi16">"El secreto para salir adelante es empezar." – Mark Twain</string>
+    <string name="busi17">"En el mundo de los negocios, el espejo retrovisor siempre es más claro que el parabrisas." – Warren Buffett</string>
+    <string name="busi18">"Concéntrate en ser productivo en lugar de estar ocupado." – Tim Ferriss</string>
+    <string name="busi19">"Un viaje de mil millas comienza con un paso, y cada paso que das lleva tu pequeña empresa a nuevas alturas."</string>
+    <string name="busi20">"El crecimiento nunca es casualidad; es el resultado de fuerzas que trabajan juntas." – James Cash Penney</string>
+
+
+    <string name="busi21">"Toda pequeña empresa es una historia de riesgo, resiliencia y la convicción de que algo grande puede surgir de algo pequeño."</string>
+    <string name="busi22">"La adaptabilidad se trata de la poderosa diferencia entre adaptarse para afrontar y adaptarse para ganar." – Max McKeown</string>
+    <string name="busi23">"Tu negocio nunca es demasiado pequeño para innovar."</string>
+    <string name="busi24">"Construir un negocio exitoso significa ser capaz de navegar el cambio y la incertidumbre sin perder el enfoque en tu misión."</string>
+    <string name="busi25">"Convierte a cada cliente en un embajador de la marca superando sus expectativas en todo momento."</string>
+    <string name="busi26">"El éxito de las pequeñas empresas se impulsa con la ambición y se sostiene con la persistencia."</string>
+    <string name="busi27">"Cuando las pequeñas empresas tienen éxito, las comunidades prosperan."</string>
+    <string name="busi28">"La gente no compra bienes ni servicios. Compra relaciones, historias y magia." – Seth Godin</string>
+    <string name="busi29">"No construyes un negocio, construyes personas, y luego las personas construyen el negocio." – Zig Ziglar</string>
+    <string name="busi30">"Las pequeñas empresas son el corazón de una comunidad. Generan empleos, oportunidades y orgullo local."</string>
+
+
+    <string name="busi31">"Una pequeña empresa no se trata del propietario, sino del valor que aporta a la comunidad que la rodea."</string>
+    <string name="busi32">"La mejor manera de predecir tu futuro es crearlo." – Peter Drucker</string>
+    <string name="busi33">"Las pequeñas empresas ofrecen algo que las grandes empresas a menudo no pueden: conexión personal y autenticidad."</string>
+    <string name="busi34">"Detrás de cada pequeña empresa, hay una historia que vale la pena conocer. Todas las tiendas de barrio de nuestros pueblos y ciudades comenzaron en algún lugar."</string>
+    <string name="busi35">"Para construir una comunidad fuerte, debemos apoyar los sueños y el crecimiento de nuestras pequeñas empresas."</string>
+    <string name="busi36">"Las pequeñas empresas nos recuerdan que toda gran empresa comenzó con una sola idea y un acto de fe."</string>
+    <string name="busi37">"No hay mejor manera de apoyar a tu comunidad local que comprando en pequeñas empresas y apoyando a los negocios locales."</string>
+    <string name="busi38">"Ser fundador no es un trabajo, es un rol, una actitud." – Jack Dorsey</string>
+    <string name="busi39">"Establecer objetivos es el primer paso para convertir lo invisible en visible." —Tony Robbins</string>
+
+
+
+    <string name="busi40"> “Concentra todos tus pensamientos en el trabajo que tienes entre manos. Los rayos del sol no queman hasta que se enfocan.” —Alexander Graham Bell</string>
+    <string name="busi41">“O diriges el día o el día te dirige a ti.” —Jim Rohn</string>
+    <string name="busi42">“La ambición es el camino al éxito. La persistencia es el vehículo en el que llegas.” —Bill Bradley</string>
+    <string name="busi43">“Unirse es un comienzo; mantenerse unido es progreso; trabajar unido es éxito.” —Henry Ford</string>
+    <string name="busi44">“Los desafíos son lo que hace la vida interesante y superarlos es lo que le da sentido.” —Joshua J. Marine</string>
+    <string name="busi45">“Siempre es mejor sorprender a la gente y cambiar sus expectativas que darles exactamente lo que creen que puedes hacer.” —Jonah Hill</string>
+    <string name="busi46">“No juzgues cada día por la cosecha que recoges, sino por las semillas que siembras.” —Robert Louis Stevenson</string>
+    <string name="busi47">“Sueña en grande y atrévete a fracasar.” —Norman Vaughan</string>
+    <string name="busi48">“Una vez que enfrentas tu miedo, nada es tan difícil como crees.” —Olivia Newton-John</string>
+
+
+    <string name="busi49">“Si cambias tu forma de ver las cosas, las cosas que ves cambian.” —Wayne Dyer</string>
+    <string name="busi50">“Enfrentarás muchas derrotas en la vida, pero nunca te dejes vencer.” —Maya Angelou</string>
+    <string name="short1">“Siempre parece imposible hasta que se hace.” — Nelson Mandela</string>
+    <string name="short2">“Sigue hambriento, sigue siendo insensato.” — Steve Jobs</string>
+    <string name="short3">“La felicidad no es algo prefabricado. Proviene de tus propias acciones.” — Dalai Lama</string>
+    <string name="short4">“Ríe tanto como respiras y ama mientras vivas.” — Johnny Depp</string>
+    <string name="short5">“Si voy a contar una historia real, empezaré con mi nombre.” — Kendrick Lamar</string>
+    <string name="short6">“Cambia el mundo siendo tú mismo.” — Amy Poehler</string>
+    <string name="short7">“El mañana es ahora.” — Eleanor Roosevelt</string>
+    <string name="short8">“Debes esperar grandes cosas de ti mismo antes de poder hacerlas.” — Michael Jordan</string>
+    <string name="short9">“Todo lo que puedas imaginar es real.” — Pablo Picasso</string>
+
+
+    <string name="short10">“La normalidad es un camino pavimentado: es cómodo caminar, pero no crecen flores.” — Vincent van Gogh</string>
+    <string name="short11">“La simplicidad es la máxima sofisticación.” — Leonardo da Vinci</string>
+    <string name="short12">“Ámate a ti mismo primero y todo lo demás se acomoda.” — Lucille Ball</string>
+    <string name="short13">“Dirige desde el corazón, no desde la cabeza.” — Princesa Diana</string>
+    <string name="short14">“No hay sustituto para el trabajo duro.” — Thomas Edison</string>
+    <string name="short15">“Nunca dejes que tus emociones dominen tu inteligencia.” — Drake</string>
+    <string name="short16">“Convierte tus heridas en sabiduría.” — Oprah Winfrey</string>
+    <string name="short17">“No tengo nada que perder, pero sí algo que ganar.” — Eminem</string>
+    <string name="short18">“Un alma feliz es el mejor escudo contra un mundo cruel.” — Atticus</string>
+    <string name="short19">“Que la belleza de lo que amas sea lo que haces.” — Rumi</string>
+    <string name="short20">“Hagas lo que hagas, hazlo bien.” — Walt Disney</string>
+    <string name="short21">“Cada momento es un nuevo comienzo.” — T.S. Eliot</string>
+
+
+
+    <string name="short22">“Para triunfar en la vida, necesitas tres cosas: buena voluntad, agallas y buen humor.” — Reba McEntire</string>
+    <string name="short23">“Vive bajo el sol, nada en el mar, disfruta del aire puro.” — Ralph Waldo Emerson</string>
+    <string name="short24">Nunca te arrepientas de nada que hayas hecho con sincero afecto; nada se pierde si nace del corazón. — Basil Rathbone</string>
+    <string name="short25">“La vida es como andar en bicicleta. Para mantener el equilibrio, debes seguir moviéndote.” — Albert Einstein</string>
+    <string name="short26">“Llegó un momento en que el riesgo de permanecer en el capullo era más doloroso que el riesgo de florecer.” — Anaïs Nin</string>
+    <string name="short27">“Nunca es tarde para ser lo que podrías haber sido.” — George Eliot</string>
+    <string name="short28">“El crecimiento comienza cuando empezamos a aceptar nuestra propia debilidad.” — Jean Vanier</string>
+    <string name="short29">“Vive como si fueras a morir mañana.” — Mahatma Gandhi</string>
+    <string name="short30">“Siempre es el momento adecuado para hacer lo correcto.” — Martin Luther King Jr.</string>
+
+
+    <string name="short31">“La felicidad depende de nosotros mismos.” — Aristóteles</string>
+    <string name="short32">“Si no te gusta el camino que recorres, empieza a pavimentar otro.” — Dolly Parton</string>
+    <string name="short33">“Vive una vida sencilla; ¡poseerás los tesoros más hermosos del mundo!” — Mehmet Murat Ildan</string>
+    <string name="short34">“Una vida sencilla da lugar a mayor claridad, paz interior y relaciones significativas.” — Margo Vader</string>
+    <string name="short35">“La vida no se trata de encontrarte a ti mismo. La vida se trata de crearte a ti mismo.” — George Bernard Shaw</string>
+    <string name="short36">“Nuestra vida más auténtica es cuando estamos despiertos, en sueños.” — Henry David Thoreau</string>
+    <string name="short37">“Lo mejor de este mundo no es tanto dónde estamos, sino en qué dirección vamos.” — Oliver Wendall Holmes Jr.</string>
+    <string name="short38">“Una sonrisa cálida es el lenguaje universal de la amabilidad.” — William Arthur Ward</string>
+    <string name="short39">“Decidí que no puedo pagarle a nadie para que retroceda el tiempo, así que mejor lo supero.” — Serena Williams</string>
+    <string name="short40">“La verdadera dificultad es superar cómo piensas sobre ti mismo.” — Maya Angelou</string>
+
+
+
+    <string name="short41">“Nunca me ha dolido lo que no he dicho.” — Calvin Coolidge</string>
+    <string name="short42">“Tanto si crees que puedes como si no, tienes razón.” — Henry Ford</string>
+    <string name="short43">“Las decisiones sin acciones no valen nada.” — W. Clement Stone</string>
+    <string name="short44">“Ya que obtienes más alegría al dar alegría a los demás, deberías pensar mucho en la felicidad que puedes dar.” — Eleanor Roosevelt</string>
+    <string name="short45">“Sueña como si fueras a vivir para siempre, vive como si fueras a morir hoy.” — James Dean</string>
+    <string name="short46">“¡Oh, las cosas que puedes encontrar si no te quedas atrás!” — Dr. Seuss</string>
+    <string name="short47">“Sé tan bueno que no puedan ignorarte.” — Steve Martin</string>
+    <string name="short48">“Si dices la verdad, no tienes que recordar nada.” — Mark Twain</string>
+    <string name="short49">“No necesito que sea fácil, necesito que valga la pena.” — Lil Wayne</string>
+    <string name="short50">“Si no puedes hacer grandes cosas, haz pequeñas cosas de una manera excelente.” — Napoleon Hill</string>
+
+
+
+    <string name="s1">“El éxito no es definitivo; el fracaso no es fatal: lo que cuenta es la valentía para continuar.” —Winston Churchill</string>
+    <string name="s2">“Es mejor fracasar en la originalidad que triunfar en la imitación.” —Herman Melville</string>
+    <string name="s3">“El camino al éxito y al fracaso son casi exactamente el mismo.” —Colin R. Davis</string>
+    <string name="s4">“El éxito suele llegar a quienes están demasiado ocupados para buscarlo.” —Henry David Thoreau</string>
+    <string name="s5">“Desarrolla el éxito a partir de los fracasos. El desánimo y el fracaso son dos de los peldaños más seguros hacia el éxito.” —Dale Carnegie</string>
+    <string name="s6">“Hay tres maneras de alcanzar el éxito definitivo: La primera es ser amable. La segunda es ser amable. La tercera es ser amable.” —Mister Rogers</string>
+    <string name="s7">“Nunca soñé con el éxito. Trabajé para conseguirlo.” —Estée Lauder</string>
+
+
+
+    <string name="s8">“El éxito es conseguir lo que quieres; la felicidad es desear lo que obtienes.” ―W. P. Kinsella</string>
+    <string name="s9">“No puedes ser ese niño parado en la cima del tobogán, dándole vueltas. Tienes que tirarte por el tobogán.” —Tina Fey</string>
+    <string name="s10">“Cuando creo en algo, soy como un perro con un hueso.” —Melissa McCarthy</string>
+    <string name="s11">“Y llegó el día en que el riesgo de permanecer encerrado en un capullo fue más doloroso que el riesgo de florecer.” —Anaïs Nin</string>
+    <string name="s12">“El estándar que pasas por alto es el estándar que aceptas.” —David Hurley</string>
+    <string name="s13">“He buscado en todos los parques de todas las ciudades y no he encontrado ningún estatuto de comités.” —Gilbert K. Chesterton</string>
+    <string name="s14">“El éxito es ir de fracaso en fracaso sin perder el entusiasmo.” ―Winston Churchill</string>
+    <string name="s15">“Mantén la vista en las estrellas y los pies en la tierra.” ―Theodore Roosevelt</string>
+
+
+
+    <string name="s16">“La perfección es inalcanzable. Pero si la perseguimos, podemos alcanzar la excelencia.” —Vince Lombardi</string>
+    <string name="s17">“Ten una buena idea y no la abandones. Persevera y trabaja en ella hasta que esté bien hecha.” —Walt Disney</string>
+    <string name="s18">“El optimismo es la fe que conduce al logro. Nada se puede hacer sin esperanza y confianza.” —Helen Keller</string>
+    <string name="s19">“El pesimista ve dificultades en cada oportunidad. El optimista ve oportunidades en cada dificultad.” —Winston Churchill</string>
+    <string name="s20">“No dejes que el ayer ocupe demasiado del hoy.” —Will Rogers</string>
+    <string name="s21">“Si trabajas en algo que realmente te importa, no necesitas que te presionen. La visión te atrae.” —Steve Jobs</string>
+    <string name="s22">“La experiencia es una maestra difícil porque primero da el examen y después la lección.” ―Vernon Sanders Law</string>
+    <string name="s23">“Saber cuánto hay que saber es el comienzo de aprender a vivir.” —Dorothy West</string>
+
+
+
+    <string name="s25">“Fijarse metas es el secreto de un futuro prometedor.” —Tony Robbins</string>
+    <string name="s26">“Debemos estar dispuestos a deshacernos de la vida que hemos planeado para tener la vida que nos espera.” —Joseph Campbell</string>
+    <string name="ss26">“El éxito suele llegar a quienes están demasiado ocupados para buscarlo.” —Henry David Thoreau </string>
+    <string name="ss27">“Es mejor fracasar en la originalidad que triunfar en la imitación.” —Herman Melville</string>
+    <string name="ss28">“Desarrolla el éxito a partir de los fracasos. El desánimo y el fracaso son dos de los peldaños más seguros hacia el éxito.” —Dale Carnegie</string>
+    <string name="ss29">“Un líder es aquel que conoce el camino, lo recorre y lo muestra.” —John C. Maxwell</string>
+    <string name="ss30">“Gestión es hacer las cosas bien; liderazgo es hacer lo correcto.” —Peter Drucker</string>
+    <string name="ss31">“Convertirse en líder es sinónimo de convertirse en uno mismo. Es así de simple, y también así de difícil.” —Warren Bennis</string>
+    <string name="ss32">“El éxito es ir de fracaso en fracaso sin perder el entusiasmo.” —Winston Churchill</string>
+
+
+    <string name="ss33">“La perfección no es alcanzable. Pero si la perseguimos, podemos alcanzar la excelencia.” —Vince Lombardi</string>
+    <string name="ss34">“El optimismo es la fe que conduce al logro. Nada se puede hacer sin esperanza y confianza.” —Helen Keller</string>
+    <string name="ss35">“El éxito no es definitivo; el fracaso no es fatal: lo que cuenta es la valentía para continuar.” —Winston Churchill</string>
+    <string name="ss36">“Es mejor fracasar en la originalidad que triunfar en la imitación.” —Herman Melville</string>
+    <string name="ss37">“El camino al éxito y al fracaso son casi exactamente el mismo.” —Colin R. Davis</string>
+    <string name="ss38">“El éxito suele llegar a quienes están demasiado ocupados para buscarlo.” —Henry David Thoreau</string>
+    <string name="ss39">“Hay tres maneras de alcanzar el éxito definitivo: La primera es ser amable. La segunda es ser amable. La tercera es ser amable.” —Mister Rogers</string>
+    <string name="ss40">“Nunca soñé con el éxito. Trabajé para conseguirlo.” —Estée Lauder</string>
+    <string name="ss41">“El éxito es conseguir lo que quieres; la felicidad es desear lo que obtienes.” ―W. P. Kinsella</string>
+
+
+
+    <string name="ss42">“No puedes ser ese niño parado en la cima del tobogán, dándole vueltas. Tienes que lanzarte por el tobogán.” —Tina Fey</string>
+    <string name="ss43">“El estándar que superas es el estándar que aceptas.” —David Hurley</string>
+    <string name="ss44">“El éxito es ir de fracaso en fracaso sin perder el entusiasmo.” —Winston Churchill</string>
+    <string name="ss45">“Ten una buena idea y no la pierdas. Persevera y trabaja en ella hasta que esté bien hecha.” —Walt Disney</string>
+    <string name="ss46">“El optimismo es la fe que conduce al logro. Nada se puede hacer sin esperanza y confianza.” —Helen Keller</string>
+    <string name="ss47">“El pesimista ve dificultad en cada oportunidad. El optimista ve oportunidad en cada dificultad.” —Winston Churchill</string>
+    <string name="ss48">“Fijarse metas es el secreto de un futuro prometedor.” —Tony Robbins</string>
+
+
+    <string name="ss49">“Concentra todos tus pensamientos en el trabajo que tienes entre manos. Los rayos del sol no queman hasta que se enfocan.” —Alexander Graham Bell</string>
+    <string name="ss50">“Fijarse metas es el primer paso para convertir lo invisible en visible.” —Tony Robbins</string>
+    <string name="p1">Enfrentarás muchas derrotas en la vida, pero nunca te dejes vencer.” – Maya Angelou, "Y aún me levanto"</string>
+    <string name="p2">“En tres palabras puedo resumir todo lo que he aprendido sobre la vida: Continúa.” – Robert Frost</string>
+    <string name="p3">“La vida es una larga lección de humildad.” – J.M. Barrie, "El pequeño ministro"</string>
+    <string name="p4">“Vivir es lo más raro del mundo. La mayoría de la gente existe, eso es todo.” – Oscar Wilde</string>
+    <string name="p5">"Lo más importante es disfrutar la vida, ser feliz, eso es todo lo que importa." – Audrey Hepburn</string>
+    <string name="p6">"Para triunfar en la vida, necesitas tres cosas: buena voluntad, agallas y buen humor." – Reba McEntire</string>
+
+
+    <string name="p7">"Debemos estar dispuestos a renunciar a la vida que planeamos para tener la vida que nos espera." – Joseph Campbell</string>
+    <string name="p8">"La vida es una sucesión de lecciones que hay que vivir para comprender." – Ralph Waldo Emerson</string>
+    <string name="p9">"Ama la vida que vives. Vive la vida que amas." – Bob Marley</string>
+    <string name="p10">"Me enseñaron que el camino del progreso no es ni rápido ni fácil." – Marie Curie</string>
+    <string name="p11">"Quien tiene un porqué para vivir puede soportar casi cualquier cómo." – Friedrich Nietzsche</string>
+    <string name="p12">"Solo se vive una vez, pero si se hace bien, una vez es suficiente." – Mae West</string>
+    <string name="p13">"El secreto de una vida exitosa reside en descubrir cuál es el destino de uno y luego hacerlo." – Henry Ford</string>
+    <string name="p14">"Para escribir sobre la vida, primero hay que vivirla." – Ernest Hemingway</string>
+    <string name="p15">"La vida no tiene límites, excepto los que tú mismo te impones." – Les Brown</string>
+    <string name="p16">"Vive cada segundo sin dudarlo." – Elton John</string>
+
+
+    <string name="p17">"El día más desperdiciado es aquel en el que no se ríe." – E. E. Cummings</string>
+    <string name="p18">"Empieza cada día con un pensamiento positivo y un corazón agradecido." – Roy Bennett</string>
+    <string name="p19">"Todo lo que necesitas en esta vida es ignorancia y confianza; entonces el éxito está asegurado." – Mark Twain</string>
+    <string name="p20">"Creo que si simplemente te levantas y sigues adelante, la vida se abrirá ante ti. Algo te motiva a seguir adelante." – Tina Turner</string>
+    <string name="p21">"Muchos de los fracasos de la vida son personas que no se dieron cuenta de lo cerca que estaban del éxito cuando se dieron por vencidos." – Thomas Edison</string>
+    <string name="p22">"Tengo sentimientos muy fuertes sobre cómo vives tu vida. Siempre miras hacia adelante, nunca miras hacia atrás." – Ann Richards</string>
+    <string name="p23">"La vida es como andar en bicicleta. Para mantener el equilibrio, debes seguir moviéndote." – Albert Einstein</string>
+    <string name="p24">"La vida se encoge o se expande según tu valentía." – Anaïs Nin</string>
+    <string name="p25">"La vida feliz no se encuentra. Se crea." – Camilla Eyring Kimball</string>
+
+
+    <string name="p26">"Una vida no importa excepto por el impacto que tiene en otras vidas." – Jackie Robinson</string>
+    <string name="p27">"El propósito de la vida es vivirla, saborear la experiencia al máximo, buscar con entusiasmo y sin miedo experiencias nuevas y más enriquecedoras." – Eleanor Roosevelt</string>
+    <string name="p28">"La mayor aventura que puedes emprender es vivir la vida de tus sueños." – Oprah Winfrey</string>
+    <string name="p29">"Si esta historia te pertenece, puedes escribir el final." – Brené Brown</string>
+    <string name="p30">"La vida es como una moneda. Puedes gastarla como quieras, pero solo se gasta una vez." – Lillian Dickinson</string>
+    <string name="p31">"La vida se trata de dejar huella, no de generar ingresos." – Kevin Kruse</string>
+    <string name="p32">"No hay arrepentimientos en la vida, solo lecciones." – Jennifer Aniston</string>
+    <string name="p33">"Cuanto más vivo, más hermosa se vuelve la vida." – Frank Lloyd Wright</string>
+    <string name="p34">"Si amas la vida, no pierdas el tiempo, porque el tiempo es de lo que está hecha la vida." – Bruce Lee</string>
+    <string name="p35">"Los errores son parte de la vida. Lo que cuenta es la respuesta al error." – Nikki Giovanni</string>
+
+
+    <string name="p36">"La vida no es un problema por resolver, sino una realidad por experimentar." – Soren Kierkegaard</string>
+    <string name="p37">"Tu tiempo es limitado, así que no lo malgastes viviendo la vida de otro." – Steve Jobs</string>
+    <string name="p38">"Si todo fuera perfecto, nunca aprenderías ni crecerías." – Beyoncé</string>
+    <string name="p39">"Si no cambiamos, no crecemos. Si no crecemos, no vivimos de verdad." – Gail Sheehy</string>
+    <string name="p40">"La vida no tiene que ser perfecta para ser maravillosa." – Annette Funicello</string>
+    <string name="p41">"La gran lección de la vida, cariño, es no tenerle miedo a nada ni a nadie." – Frank Sinatra</string>
+    <string name="p42">"Creo que he descubierto el secreto de la vida: simplemente aguantas hasta que te acostumbras." – Charles Schulz</string>
+    <string name="p43">"La vida es muy interesante... al final, algunos de tus mayores dolores se convierten en tus mayores fortalezas." – Drew Barrymore</string>
+    <string name="p44">"El viaje más importante que puedes hacer en la vida es encontrar a alguien a medio camino." – Henry Boye</string>
+
+
+    <string name="p45">"La vida no se trata de encontrarte a ti mismo. Se trata de crearte a ti mismo." – George Bernard Shaw</string>
+    <string name="p46">“La perfección es inalcanzable. Pero si la perseguimos, podemos alcanzar la excelencia.” —Vince Lombardi</string>
+    <string name="p47">“Ten una buena idea y no la abandones. Persevera y trabaja en ella hasta que esté bien hecha.” —Walt Disney</string>
+    <string name="p48">“El optimismo es la fe que conduce al logro. Nada se puede hacer sin esperanza y confianza.” —Helen Keller</string>
+    <string name="p49">“El pesimista ve dificultad en cada oportunidad. El optimista ve oportunidad en cada dificultad.” —Winston Churchill</string>
+    <string name="p50">“No dejes que el ayer ocupe demasiado del hoy.” —Will Rogers</string>
+    <string name="tamq">Citas en inglés</string>
+    <string name="tamv">Citas en inglés</string>
+
+</resources>

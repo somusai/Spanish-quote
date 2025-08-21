@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:dist="http://schemas.android.com/apk/distribution"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.saapps.spanishmotivationquotes">
+    <supports-screens
+        android:anyDensity="true"
+        android:largeScreens="true"
+        android:normalScreens="true"
+        android:screenOrientation="portrait"
+        android:smallScreens="true"
+        android:xlargeScreens="true" />
+
+    <application
+
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Tamilmotivationquotes"
+        android:largeHeap="true"
+        android:usesCleartextTraffic="true"
+        android:enableOnBackInvokedCallback="true"
+
+
+        >
+        <activity
+            android:name="com.saapps.spanishmotivationquotes.SplashScreen"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Tamilmotivationquotes.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name="com.saapps.spanishmotivationquotes.Motivationstatusc" android:screenOrientation="portrait"></activity>
+
+        <activity android:name="com.saapps.spanishmotivationquotes.Homescreen" android:screenOrientation="portrait"></activity>
+
+        <activity android:name="com.saapps.spanishmotivationquotes.Inspirationstatus"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name="com.saapps.spanishmotivationquotes.Motivationstatus"
+            android:screenOrientation="portrait" android:enableOnBackInvokedCallback="false"></activity>
+        <activity android:name="com.saapps.spanishmotivationquotes.Positivequotes"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name="com.saapps.spanishmotivationquotes.Lifequotes"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name="com.saapps.spanishmotivationquotes.Attitude"
+            android:screenOrientation="portrait"></activity>
+
+        <activity android:name="com.saapps.spanishmotivationquotes.Businessquotes"
+            android:screenOrientation="portrait"></activity>
+
+        <activity android:name="com.saapps.spanishmotivationquotes.Shortquotes"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name="com.saapps.spanishmotivationquotes.Successquotes"
+            android:screenOrientation="portrait"></activity>
+        <activity android:name="com.saapps.spanishmotivationquotes.PowerfulQuotes"
+            android:screenOrientation="portrait"></activity>
+
+
+    </application>
+    <uses-permission android:name="android.permission.INTERNET"/>
+</manifest>
